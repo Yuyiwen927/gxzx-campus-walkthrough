@@ -11,13 +11,16 @@
 
 ## 📦 下载完整工程（9.5 GB）
 
+> 注：GitHub 的 Release 附件名会去掉中文字符，所以附件名改成了 ASCII 的 `gxzx-campus-walkthrough.zip.001` … `.020`（内容与文件名无影响）。
+
+
 GitHub 仓库内单文件不能超过 100 MB，Release 的单个附件上限 2 GB，所以完整工程压缩包被切成 **20 卷**，
 放在 [Releases](https://github.com/Yuyiwen927/gxzx-campus-walkthrough/releases/latest)：
 
 | 文件 | 大小（字节） |
 |---|---:|
-| `广信中学·校园漫游-完整工程.zip.001` … `.019`（每个） | 509,938,044 |
-| `广信中学·校园漫游-完整工程.zip.020` | 509,938,036 |
+| `gxzx-campus-walkthrough.zip.001` … `.019`（每个） | 509,938,044 |
+| `gxzx-campus-walkthrough.zip.020` | 509,938,036 |
 
 **合并**（把 20 个分卷下到同一个文件夹）：
 
@@ -25,13 +28,13 @@ GitHub 仓库内单文件不能超过 100 MB，Release 的单个附件上限 2 G
 - Windows 命令提示符（把卷名依次写出来）：
 
 ```
-copy /b "广信中学·校园漫游-完整工程.zip.001"+"广信中学·校园漫游-完整工程.zip.002"+"广信中学·校园漫游-完整工程.zip.003"+"广信中学·校园漫游-完整工程.zip.004"+"广信中学·校园漫游-完整工程.zip.005"+"广信中学·校园漫游-完整工程.zip.006"+"广信中学·校园漫游-完整工程.zip.007"+"广信中学·校园漫游-完整工程.zip.008"+"广信中学·校园漫游-完整工程.zip.009"+"广信中学·校园漫游-完整工程.zip.010"+"广信中学·校园漫游-完整工程.zip.011"+"广信中学·校园漫游-完整工程.zip.012"+"广信中学·校园漫游-完整工程.zip.013"+"广信中学·校园漫游-完整工程.zip.014"+"广信中学·校园漫游-完整工程.zip.015"+"广信中学·校园漫游-完整工程.zip.016"+"广信中学·校园漫游-完整工程.zip.017"+"广信中学·校园漫游-完整工程.zip.018"+"广信中学·校园漫游-完整工程.zip.019"+"广信中学·校园漫游-完整工程.zip.020" "广信中学·校园漫游-完整工程.zip"
+copy /b "gxzx-campus-walkthrough.zip.001"+"gxzx-campus-walkthrough.zip.002"+"gxzx-campus-walkthrough.zip.003"+"gxzx-campus-walkthrough.zip.004"+"gxzx-campus-walkthrough.zip.005"+"gxzx-campus-walkthrough.zip.006"+"gxzx-campus-walkthrough.zip.007"+"gxzx-campus-walkthrough.zip.008"+"gxzx-campus-walkthrough.zip.009"+"gxzx-campus-walkthrough.zip.010"+"gxzx-campus-walkthrough.zip.011"+"gxzx-campus-walkthrough.zip.012"+"gxzx-campus-walkthrough.zip.013"+"gxzx-campus-walkthrough.zip.014"+"gxzx-campus-walkthrough.zip.015"+"gxzx-campus-walkthrough.zip.016"+"gxzx-campus-walkthrough.zip.017"+"gxzx-campus-walkthrough.zip.018"+"gxzx-campus-walkthrough.zip.019"+"gxzx-campus-walkthrough.zip.020" "gxzx-campus-walkthrough.zip"
 ```
 
 - 或用 Python（同一文件夹里）：
 
 ```
-python -c "import glob;open('广信中学·校园漫游-完整工程.zip','wb').write(b''.join(open(f,'rb').read() for f in sorted(glob.glob('*.zip.0*'))))"
+python -c "import glob;open('gxzx-campus-walkthrough.zip','wb').write(b''.join(open(f,'rb').read() for f in sorted(glob.glob('*.zip.0*'))))"
 ```
 
 合并后完整 zip 的 SHA-256：
